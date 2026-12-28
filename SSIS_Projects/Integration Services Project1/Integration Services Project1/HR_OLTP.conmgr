@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="HR_OLTP"
+  DTS:DTSID="{C5A9BF0D-B8D1-43B8-A9A7-25C10C1A0B23}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=LAPTOP-K6GUM27V\LOCALHOST;Initial Catalog=HR_OLTP;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Trust Server Certificate=True;Application Name=SSIS-Integration Services Project1-{C5A9BF0D-B8D1-43B8-A9A7-25C10C1A0B23}LAPTOP-K6GUM27V\LOCALHOST.HR_OLTP;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
